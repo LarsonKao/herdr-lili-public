@@ -1,0 +1,21 @@
+{
+  "fresh": "#fff0c9",
+  "ring": "#c3aeff",
+  "warn": "#ff8fc0",
+  "mark": "#ffffff",
+  "tick": "gold",
+  "track": "#3d3a47",
+  "frame": "#0a0a0c",
+  "frameEdge": "gold",
+  "frameLine": "gold 2e",
+  "rule": "gold 33",
+  "quote": "#ffffff08",
+  "quoteEdge": "gold 24",
+  "panel": "#0a0a0ce6",
+  "line": "gold 1f",
+  "meterFrom": "#4f37b0",
+  "meterTo": "#ffa9cf",
+  "slot": "#060508d9",
+  "sheen": "#ffffff59",
+  "tip": "#fffaf0"
+}

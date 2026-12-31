@@ -1,0 +1,32 @@
+{
+  "name": "深夜咖啡店",
+  "about": "吧台、吊燈和下雨的窗",
+  "image": "cafe.png",
+  "lights": [
+    {
+      "color": "gold",
+      "left": 114,
+      "up": 184,
+      "size": 150,
+      "period": 2600
+    },
+    {
+      "color": "gold",
+      "left": -50,
+      "up": 60,
+      "size": 230,
+      "period": 4700
+    },
+    {
+      "color": "pink",
+      "left": 90,
+      "up": 100,
+      "size": 220,
+      "period": 3600
+    }
+  ],
+  "dust": [
+    "gold",
+    "gold"
+  ]
+}

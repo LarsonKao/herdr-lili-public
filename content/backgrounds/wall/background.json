@@ -1,0 +1,32 @@
+{
+  "name": "螢幕牆",
+  "about": "滿牆的螢幕，紫色和粉色的光",
+  "image": "room.png",
+  "lights": [
+    {
+      "color": "violet",
+      "left": -50,
+      "up": 90,
+      "size": 230,
+      "period": 3600
+    },
+    {
+      "color": "pink",
+      "left": 90,
+      "up": 110,
+      "size": 220,
+      "period": 4700
+    },
+    {
+      "color": "gold",
+      "left": 75,
+      "up": 170,
+      "size": 150,
+      "period": 2600
+    }
+  ],
+  "dust": [
+    "gold",
+    "pink"
+  ]
+}

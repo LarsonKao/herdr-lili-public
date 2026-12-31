@@ -1,0 +1,14 @@
+Use your built-in image generation tool to create ONE image from the brief below, then save it in the current directory as lili-new.png. Do not draw with code. The image tool may write to its own default output folder; copy the result from there. Do not modify anything else outside the current directory. When finished, report pixel size and whether it has an alpha channel.
+
+Use the attached image as the reference for art style, color palette, cat ears and gold hair clips only. Change the face, hair and outfit as follows.
+
+Original character: a young adult woman, 20 years old, university-student age, clearly an adult with adult body proportions (about 7 heads tall). Softer and cuter face than the reference: rounder cheeks, larger warm amber-gold eyes, softer eyelashes, gentle eyebrows, less makeup, less sharp jaw. No glasses.
+
+Hair: long softly wavy black hair falling past her chest and behind her back, soft bangs, violet-to-pink gradient on the inner layer and tips, two small gold hair clips.
+
+Outfit, simple and neat, no jacket: loose black long-sleeve knit sweater with a wide straight horizontal boat neckline that shows the collarbones, no cleavage, sweater hem over high-waisted long black trousers with a slim belt and gold buckle, thin pink and violet stripes along the sleeves.
+
+Expression and pose: small pout with a hint of a smile she is trying to hide, light blush, looking at the viewer, one hand on her hip and the other pointing up beside her face as if giving a reminder. Lively and cute.
+
+Composition: vertical 2:3, single character, centered, upright, head to hips, clear empty margin above both ears and on both sides.
+This is a character cutout layer that will be placed over different backgrounds: fully transparent background, crisp clean edge, neutral even lighting. Absolutely no glow, no halo, no haze, no backlight, no shadow behind the character. No text, no logo, no frame.

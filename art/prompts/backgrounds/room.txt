@@ -1,0 +1,9 @@
+Use your built-in image generation tool to create ONE image from the brief below, using the attached image as the reference for the room, palette and art style, then save it in the current directory as one-bg.png. Do not draw with code. The image tool may write to its own default output folder; copy the result from there. Do not modify anything else outside the current directory. When finished, report the pixel size.
+
+One single continuous wallpaper for a whole desktop app window: the same dark hacker hideout at night, one wide room seen straight on, with no split, no panel, no vertical seam and one consistent perspective and light.
+
+A wall of monitors fills the lower left and continues to the right as dim sleeping screens and server racks with tiny violet and gold indicator lights, all on the same back wall. The dark floor spans the full width with soft violet and pink reflections that connect the left and right sides. One warm gold lamp at the lower left third.
+
+Overall extremely dark and low contrast so white text on top stays readable everywhere: the whole upper 55 percent is near-black with only faint hanging cables. The left quarter is slightly brighter in its lower part, with empty floor space in front for a character to stand. Everything to the right gets gradually darker and softer, as a natural light falloff of the same room, never black-cut.
+
+Polished modern sci-fi anime game background art, palette limited to layered blacks, violet #A98BFF, pink #FF9FC9, gold #E6C98A. Nearly square, slightly taller than wide. No people, no readable text, no logo.

@@ -1,0 +1,8 @@
+Use your built-in image generation tool to create ONE image from the brief below, then save it in the current directory as out.png. Do not draw with code. The image tool may write to its own default output folder; copy the result from there. Do not modify anything else outside the current directory. When finished, report pixel size and whether it has an alpha channel.
+
+Place: a tinkerer's repair workshop at night. Lower left: a workbench with a small half-built round robot, hanging tools, gears, an orange work lamp; shelves with parts fade to the right. Palette: layered blacks and dark warm grey, apricot orange, brass, tiny green indicator lights.
+
+Use the attached image ONLY as the reference for composition, darkness and how the light falls; the place and objects must be completely different.
+One single continuous wallpaper for a whole desktop app window: one wide place seen straight on, no split, no panel, no vertical seam, one consistent perspective and light.
+Overall extremely dark and low contrast so white text on top stays readable everywhere: the whole upper 55 percent is near-black with only very faint details. The interesting, slightly brighter part is only in the lower left quarter, with empty floor space in front for a character to stand. Everything to the right gets gradually darker and softer as natural light falloff of the same place, never black-cut, with a few tiny dim lights continuing along it.
+Polished modern anime game background art. Nearly square, slightly taller than wide (about 1024 x 1103). No people, no animals, no readable text, no logo.

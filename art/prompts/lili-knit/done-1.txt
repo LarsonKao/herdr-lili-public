@@ -1,0 +1,8 @@
+Use your built-in image generation tool to create ONE image from the brief below, then save it in the current directory with the file name given. Do not draw with code. The image tool may write to its own default output folder; copy the result from there. Do not modify anything else outside the current directory. When finished, report pixel size and whether it has an alpha channel.
+File name: lili-new.png
+
+Use the attached image as the exact character reference. Same original character: a young adult woman, 20 years old, clearly an adult with adult body proportions. Keep her face, long wavy black hair with violet-to-pink inner gradient, small cat ears, gold hair clips, amber-gold eyes, loose black long-sleeve knit sweater with wide straight boat neckline and striped sleeves, long black trousers with gold-buckle belt. Same art style, same head size and same framing as the reference.
+
+Change only expression and pose: proud and pleased, arms crossed, chin slightly up, a happy grin with one tiny fang, light blush, looking slightly away as if saying "hmph, not bad, right?", ears perked up.
+
+Vertical 2:3, single character, centered, upright, head to hips, clear empty margin above both ears and on both sides. Character cutout layer: fully transparent background, crisp clean edge, neutral even lighting, no glow, no halo, no haze, no shadow behind her. No text, no logo, no frame.

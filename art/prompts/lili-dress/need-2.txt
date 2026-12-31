@@ -1,0 +1,5 @@
+Use your built-in image generation tool to create ONE image by editing the attached image, then save it in the current directory as out.png. Do not draw with code. The image tool may write to its own default output folder; copy the result from there. Do not modify anything else outside the current directory. When finished, report pixel size and whether it has an alpha channel.
+
+This is the next animation frame of the attached character, an adult woman. Keep everything identical: same canvas size, same character position and scale, same head position, same face, hair, outfit, line art, colors and transparent background. The two images will be flipped back and forth, so nothing except the listed changes may move. No glow, no halo.
+
+Only change: both eyes gently closed (a blink), and the left cat ear (viewer left) folded slightly outward as in an ear twitch.

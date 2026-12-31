@@ -1,0 +1,11 @@
+Use your built-in image generation tool to create ONE image from the brief below, then save it in the current directory as out.png. Do not draw with code. The image tool may write to its own default output folder; copy the result from there. Do not modify anything else outside the current directory. When finished, report pixel size and whether it has an alpha channel.
+
+Original character, not based on any existing game or anime character. A cute, fresh, cheerful-looking young adult woman, 21 years old, a university student, clearly an adult: adult face structure and adult body proportions, about 6.5 to 7 heads tall. Her charm is youthful and sweet rather than glamorous or mature-seductive: soft rounded face, big bright expressive eyes with light natural lashes, small nose, almost no makeup, light friendly posture, slim natural build. Wholesome, fully covered, neat everyday clothing; nothing tight, nothing revealing, no sexualized pose.
+
+Hair: SHORT fluffy wavy lavender hair, ear to chin length, one tiny braid at the side with a gold bead.
+Outfit: small tilted dark-violet witch hat, short dark-violet capelet with gold trim fastened at the collar over a white long-sleeve high-neck blouse, long dark skirt, a leather book strap.
+Personality: earnest apprentice witch, easily flustered, tries very hard. Expression and pose: slightly flustered determined smile with light blush, hugging a thick old book with one arm and raising a small wooden wand with the other hand. Pink-violet eyes.
+Art style: whimsical storybook anime illustration, soft watercolor-like texture, clean outline.
+
+Composition: vertical 2:3, single character, centered, upright, head to hips, clear empty margin above the head and on both sides, both hands fully visible and correct.
+This is a character cutout layer that will be placed over different dark backgrounds: fully transparent background, crisp clean edge, neutral even lighting, hair and clothes light enough at the edges to stay visible on near-black. Absolutely no glow, no halo, no haze, no backlight, no shadow behind the character. No text, no logo, no frame.

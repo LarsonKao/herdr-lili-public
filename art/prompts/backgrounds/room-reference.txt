@@ -1,0 +1,4 @@
+Use your built-in image generation tool to create ONE image from the brief below, then save it in the current directory with the file name given. Do not draw with code. The image tool may write to its own default output folder; copy the result from there. Do not modify anything else outside the current directory. When finished, report pixel size and whether it has an alpha channel.
+File name: hideout-bg.png
+
+Small dark hacker hideout at night, a wall of many monitors glowing violet and pink, hanging cables, a desk lamp with warm gold light. Dark and low contrast, empty center so a character can stand in front. Polished modern sci-fi anime game background art, palette limited to layered blacks, gold #E6C98A, violet #A98BFF, pink #FF9FC9. Vertical 2:3. No people, no readable text, no logo.

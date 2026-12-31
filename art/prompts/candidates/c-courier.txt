@@ -1,0 +1,11 @@
+Use your built-in image generation tool to create ONE image from the brief below, then save it in the current directory as out.png. Do not draw with code. The image tool may write to its own default output folder; copy the result from there. Do not modify anything else outside the current directory. When finished, report pixel size and whether it has an alpha channel.
+
+Original character, not based on any existing game or anime character. A cute, fresh, cheerful-looking young adult woman, 21 years old, a university student, clearly an adult: adult face structure and adult body proportions, about 6.5 to 7 heads tall. Her charm is youthful and sweet rather than glamorous or mature-seductive: soft rounded face, big bright expressive eyes with light natural lashes, small nose, almost no makeup, light friendly posture, slim natural build. Wholesome, fully covered, neat everyday clothing; nothing tight, nothing revealing, no sexualized pose.
+
+Hair: LONG deep-blue high ponytail with bright cyan tips, side-swept bangs, sporty.
+Outfit: oversized white and black windbreaker jacket zipped up to the collar with thin cyan and gold piping, messenger bag strap across the chest, long black cargo trousers, fingerless gloves.
+Personality: energetic city courier who treats every task as a delivery and hates being late. Expression and pose: confident toothy grin, one hand giving a small two-finger salute at her forehead, the other gripping the bag strap. Bright teal eyes.
+Art style: stylish sci-fi anime game character art, sharp detailed rendering, cool palette.
+
+Composition: vertical 2:3, single character, centered, upright, head to hips, clear empty margin above the head and on both sides, both hands fully visible and correct.
+This is a character cutout layer that will be placed over different dark backgrounds: fully transparent background, crisp clean edge, neutral even lighting, hair and clothes light enough at the edges to stay visible on near-black. Absolutely no glow, no halo, no haze, no backlight, no shadow behind the character. No text, no logo, no frame.

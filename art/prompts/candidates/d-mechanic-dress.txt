@@ -1,0 +1,8 @@
+Use your built-in image generation tool to create ONE image from the brief below, then save it in the current directory as out.png. Do not draw with code. The image tool may write to its own default output folder; copy the result from there. Do not modify anything else outside the current directory. When finished, report pixel size and whether it has an alpha channel.
+
+Edit the attached image: keep the same character, face, hair, hair ornament, eye color, art style, framing and scale. She is a 21-year-old university student, clearly an adult with adult body proportions. Change ONLY the outfit and, slightly, the pose as described.
+
+New outfit: apricot-and-brown checked pinafore dress with big brass buttons over a cream long-sleeve blouse with a round collar, large front pockets holding small tools, brass goggles stay on her head. Pose: fist raised happily, wrench in the other hand.
+
+The dress is opaque, comfortably loose, with a modest closed neckline, covered shoulders and a full skirt below the knee; elegant and cute through cut, fabric and details, not revealing, no sexualized pose.
+Vertical 2:3, head to hips, centered, both hands visible and correct. Character cutout layer: fully transparent background, crisp clean edge, neutral even lighting, no glow, no halo, no haze, no shadow behind. No text, no logo, no frame.
